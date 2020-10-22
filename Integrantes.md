@@ -6,6 +6,8 @@ Ingeniero de Sistemas de la Pontificia Universidad Javeriana y estudiante de la 
 
 ## Carlos Jaime Cobaleda Cruz
 
+Ingeniero de Sistemas de la Universidad Libre. Estudiante de la Maestría en Ingeniería de Sistemas y Computación. Con experiencia en desarrollo de aplicaciones web en lenguajes de programacion como Java y C#.
+
 ## Eder Julian Ardila Cubillos
 
 ## Henry Stiven Salazar Serrano
