@@ -9,7 +9,7 @@ Ingeniero de Sistemas de la Pontificia Universidad Javeriana y estudiante de la 
 ## Eder Julian Ardila Cubillos
 
 ## Henry Stiven Salazar Serrano
-
+Ingeniero de Sistemas de la Pontificia Universidad Javeriana y estudiante de la Maestría en Ingeniería de Sistemas y Computación en el énfasis de Sistemas de Información e Ingeniería de Software. Tengo experiencia en desarrollo de aplicaciones y me desempeño como ingeniero de software desarrollando desde aplicaciones sencillas y básicas hasta aplicaciones de alto desempeño. Actualmente considero por el desarrollo profesional me encuentro orientado hacia el front-end de las aplicaciones. Los lenguajes de programación que manejo son Java, Swift, C++, PHP, JavaScript y tecnologías web (HTML, CSS) y frameworks (AngularJS, Ionic, Springboot, J2E, Symfony, Laravel)
 ## Leyder Fabián Vera Quintero
 
 
